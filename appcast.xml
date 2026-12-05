@@ -6,5 +6,26 @@
     <description>Updates for JUJU Clean Master (direct download, beta).</description>
     <language>en</language>
     <!-- ITEMS -->
+    <item>
+      <title>Version 0.5 (5)</title>
+      <pubDate>Sat, 05 Dec 2026 17:06:04 GMT</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>JUJU Clean Master 0.5 — first beta for invited testers</h3>
+<ul>
+<li>Drop a subtitled master on Source: the app finds the shots and every subtitle line. Assign the shots to clean and press Go.</li>
+<li>Still shots are filled from other frames and held to one picture where the camera holds; shots with movement through the band are filled by the video model alone, which keeps them steady.</li>
+<li>Every cleaned shot reads Done, Worth a Look or Needs Manual Repair, with the frame to look at and the reasons. The Manual filter lists the shots to finish by hand.</li>
+<li>Missed a Bit (E): click a leftover, then Run This Shot. Only that shot is made again.</li>
+<li>Every run writes a delivery report (PDF): the count, one row per shot with its scores, and the shots to look at. It goes out beside every exported master.</li>
+<li>Untouched frames are copied from the source bit for bit; the source is never written to.</li>
+<li>Updates arrive in the app: JUJU Clean Master → Check for Updates….</li>
+<li>Needs an Apple silicon Mac with macOS 26 or later and Homebrew. The engine is built on your Mac the first time (right column → Install Engine).</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/mikeparsonstv-rgb/JUJU-Clean-Master/releases/download/v0.5-5/JUJU-Clean-Master-0.5-5.zip" type="application/octet-stream" sparkle:edSignature="pANK2zXsUcgHhPrhgW7uJENgvgYqSDckSAXcYpdGkPMYFf4OF1gifkHyoYpmEkQAcKRu+9BSBLWaqoQvoxspCg==" length="4678116"/>
+    </item>
   </channel>
 </rss>
